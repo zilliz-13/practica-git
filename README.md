@@ -36,3 +36,4 @@ Es necesario sincronizar el codigo de proyecto con github. En la seccion reposit
 
 2) Despues se sincrinoza la rama master local con la remota:
 # git push -u origin master
+## Cambios realizados desde la rama pruebas
